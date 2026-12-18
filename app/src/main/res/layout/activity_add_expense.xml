@@ -1,0 +1,74 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical">
+
+    <TextView
+        android:id="@+id/tvScreenTitle"
+        style="@style/ScreenTitle"
+        android:text="Add Expense" />
+
+    <!-- ScrollView so the long form can scroll (Lab 7) -->
+    <ScrollView
+        android:layout_width="match_parent"
+        android:layout_height="0dp"
+        android:layout_weight="1">
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical"
+            android:padding="16dp">
+
+            <EditText
+                android:id="@+id/etTitle"
+                style="@style/InputField"
+                android:hint="Title (e.g. Lunch)"
+                android:inputType="text" />
+
+            <EditText
+                android:id="@+id/etAmount"
+                style="@style/InputField"
+                android:hint="Amount"
+                android:inputType="numberDecimal" />
+
+            <Spinner
+                android:id="@+id/spinnerCategory"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginBottom="12dp"
+                android:background="@drawable/bg_input"
+                android:padding="12dp" />
+
+            <EditText
+                android:id="@+id/etDate"
+                style="@style/InputField"
+                android:clickable="true"
+                android:focusable="false"
+                android:hint="Date (tap to choose)"
+                android:inputType="none" />
+
+            <EditText
+                android:id="@+id/etNote"
+                style="@style/InputField"
+                android:gravity="top"
+                android:hint="Note (optional)"
+                android:inputType="textMultiLine"
+                android:minLines="3" />
+
+            <Button
+                android:id="@+id/btnSave"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="Save" />
+
+            <Button
+                android:id="@+id/btnCancel"
+                style="@style/Widget.MaterialComponents.Button.OutlinedButton"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="Cancel" />
+        </LinearLayout>
+    </ScrollView>
+</LinearLayout>
